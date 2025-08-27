@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Tab 2
+      Music
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -9,9 +9,66 @@
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
     <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
+      <ion-title size="large">MyMusic</ion-title>
     </ion-toolbar>
   </ion-header>
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+<ion-list>
+  <ion-list-header>
+    <ion-label><h1>My Favorite Songs</h1></ion-label>
+  </ion-list-header>
+
+  <ion-reorder-group (ionReorderEnd)="handleReorder($event)" disabled="false">
+  <ion-item>
+    <ion-label>
+      <h2>Starboy</h2>
+      <p>The Weeknd</p>
+    </ion-label>
+    <ion-reorder slot="end"></ion-reorder>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>
+      <h2>Blinding Lights</h2>
+      <p>The Weeknd</p>
+    </ion-label>
+    <ion-reorder slot="end"></ion-reorder>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>
+      <h2>...Ready For It?</h2>
+      <p>Taylor Swift</p>
+    </ion-label>
+    <ion-reorder slot="end"></ion-reorder>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>
+      <h2>Just Keep Watching</h2>
+      <p>Tate Mcrae</p>
+    </ion-label>
+    <ion-reorder slot="end"></ion-reorder>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>
+      <h2>Flowers</h2>
+      <p>Miley Cyrus</p>
+    </ion-label>
+    <ion-reorder slot="end"></ion-reorder>
+  </ion-item>
+
+  <ion-item>
+    <ion-label>
+      <h2>I See the Lights</h2>
+      <p>Mandy Moore</p>
+    </ion-label>
+    <ion-reorder slot="end"></ion-reorder>
+  </ion-item>
+
+  </ion-reorder-group>
+</ion-list>
+
+  <!-- <app-explore-container name="Tab 2 page"></app-explore-container> -->
 </ion-content>
